@@ -7,6 +7,7 @@ Here are some recommended slideware about DevOps
 
 # Must Watch
 1.[Short History of DevOps](https://www.youtube.com/watch?v=o7-IuYS0iSE)
+[digital-ai-periodic-table-of-devsecops.pdf](https://github.com/labdevtest23/devops/files/12770982/digital-ai-periodic-table-of-devsecops.pdf)
 
 # Good Reads
 
