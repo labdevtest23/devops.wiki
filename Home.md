@@ -16,3 +16,5 @@ Here are some recommended slideware about DevOps
 ![image](https://github.com/labdevtest23/devops/assets/146481489/a9647b46-6c0b-4825-90d6-4a74481d21cd)
 Ref: https://www.slideshare.net/hawkmanacademy/introduction-to-devops-69870752
 
+# DevOps Periodic Table
+https://digital.ai/learn/devsecops-periodic-table/
