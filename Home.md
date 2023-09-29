@@ -1,5 +1,7 @@
 Welcome to the devops wiki!
 
+# DevOps Syllabus
+[DevOps - Syllabus.pdf](https://github.com/labdevtest23/devops/files/12771171/DevOps.-.Syllabus.pdf)
 # DevOps Slides
 Here are some recommended slideware about DevOps 
 1. [Introduction to DevOps](https://www.slideshare.net/hawkmanacademy/introduction-to-devops-69870752)
